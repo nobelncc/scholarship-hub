@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:13:12.049775+00:00",
+  "updated_at": "2026-12-03T14:52:15.082631+00:00",
   "scholarships": [
     {
       "id": "2803f4e4beb09d1787ba",
@@ -1042,8 +1042,8 @@
       "description": "Chevening Fellowships are offered to mid-career professionals who have reached a position of influence and want to increase their knowledge, networks, and potential through tailored short courses, research, or professional placements at UK institutions.",
       "official_url": "https://www.chevening.org/fellowships/",
       "status": "unknown",
-      "listing_type": "funding_page",
-      "last_checked": "2026-12-02T09:40:37.590339+00:00"
+      "listing_type": "program",
+      "last_checked": "2026-12-03T14:03:19.254021+00:00"
     },
     {
       "id": "f68a8c9914d211285a8e",
@@ -1055,15 +1055,13 @@
         "United Kingdom"
       ],
       "eligible_countries": [],
-      "degree_levels": [
-        "mid-career"
-      ],
+      "degree_levels": [],
       "fields": [
-        "culture and civilisation of Islam",
-        "contemporary Muslim societies"
+        "Culture and civilisation of Islam",
+        "Contemporary Muslim societies"
       ],
       "funding_type": [
-        "fellowship"
+        "Fellowship"
       ],
       "deadline": null,
       "start_date": null,
@@ -1072,7 +1070,7 @@
       "official_url": "https://www.chevening.org/fellowships/find-a-programme/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-02T09:40:43.268836+00:00"
+      "last_checked": "2026-12-03T14:03:25.758997+00:00"
     },
     {
       "id": "ced1d60721e7ca99d230",
@@ -1517,7 +1515,7 @@
       ],
       "fields": [],
       "funding_type": [
-        "scholarship"
+        "Scholarship"
       ],
       "deadline": null,
       "start_date": null,
@@ -1526,7 +1524,7 @@
       "official_url": "https://cscuk.fcdo.gov.uk/about-us/scholarships-and-fellowships/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-02T09:42:49.400745+00:00"
+      "last_checked": "2026-12-03T14:04:24.489929+00:00"
     },
     {
       "id": "82818f7bd3e8a2594196",
@@ -2010,16 +2008,16 @@
       ],
       "fields": [],
       "funding_type": [
-        "scholarship"
+        "Scholarship"
       ],
       "deadline": null,
-      "start_date": "2027-09",
+      "start_date": null,
       "duration": null,
-      "description": "Commonwealth Master’s Scholarships are for candidates from eligible low and middle income Commonwealth countries, to undertake full-time taught Master’s study at a UK university for the purposes of gaining knowledge and skills required for sustainable development.",
+      "description": "Commonwealth Master’s Scholarships enable talented and motivated individuals from eligible low and middle income Commonwealth countries to gain the knowledge and skills required for sustainable development, by undertaking full-time taught Master’s study at a UK university.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-02T09:46:09.317993+00:00"
+      "last_checked": "2026-12-03T14:04:43.264891+00:00"
     },
     {
       "id": "fefe5c31c35b95ee82d4",
@@ -4203,17 +4201,17 @@
         "accommodation support",
         "tuition fees",
         "health insurance",
-        "Turkish language course",
+        "one-year Turkish language course",
         "one-time round-trip airfare"
       ],
       "deadline": "2026-02-20",
       "start_date": null,
       "duration": null,
-      "description": "The Türkiye Scholarships – IsDB Joint Scholarship Program is co-funded by the Presidency for Turks Abroad and Related Communities (YTB) and the Islamic Development Bank (IsDB). The program aims to enable high-achieving students from IsDB member countries and Muslim communities living in other countries to receive education at internationally recognized standards at prestigious universities in Türkiye.",
+      "description": "The Türkiye Scholarships – IsDB Joint Scholarship Program is co-funded by YTB and the Islamic Development Bank (IsDB) to enable high-achieving students from IsDB member countries and Muslim communities to study in Türkiye in fields aligned with Sustainable Development Goals.",
       "official_url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-01T00:49:11.868284+00:00"
+      "last_checked": "2026-12-03T14:50:34.035406+00:00"
     },
     {
       "id": "c591c874726e40175d11",
