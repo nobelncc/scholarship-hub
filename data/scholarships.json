@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:01:58.664016+00:00",
+  "updated_at": "2026-12-23T04:33:51.460208+00:00",
   "scholarships": [
     {
       "id": "2803f4e4beb09d1787ba",
@@ -224,7 +224,9 @@
       "destination_countries": [
         "Europe"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "worldwide"
+      ],
       "degree_levels": [
         "Master"
       ],
@@ -235,11 +237,11 @@
       "deadline": null,
       "start_date": null,
       "duration": "1 to 2 academic years",
-      "description": "Erasmus Mundus Joint Masters are prestigious international masters programs jointly designed and delivered by a group of higher education institutions. The programs typically include periods of study, research, traineeship, and thesis preparation across at least 3 institutions from 3 different countries. Full scholarships are available for the best-ranked students worldwide to cover participation costs, travel, visa, and a living allowance.",
+      "description": "Erasmus Mundus Joint Masters are prestigious, integrated, international study programmes, jointly delivered by an international consortium of higher education institutions. Full scholarships are available for the best-ranked students worldwide, covering participation costs, travel, visa, and a living allowance.",
       "official_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
-      "status": "open",
+      "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:25:57.213758+00:00"
+      "last_checked": "2026-12-23T03:51:38.903448+00:00"
     },
     {
       "id": "cf73fa8ed731f4ae2154",
@@ -266,7 +268,7 @@
       "official_url": "https://erasmus-plus.ec.europa.eu/opportunities/organisations/cooperation-among-organisations-and-institutions/erasmus-mundus-joint-masters",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:26:02.581565+00:00"
+      "last_checked": "2026-12-23T03:51:57.476145+00:00"
     },
     {
       "id": "bedb47140ba03ae3c2c2",
@@ -713,12 +715,12 @@
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "1 year",
-      "description": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. They are fully-funded, designed to allow scholars to focus on achieving their professional goals and maximizing the experience of living and studying in the UK.",
+      "duration": "One year",
+      "description": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. The scholarship is fully-funded, designed for individuals with the passion and influence to solve pressing local, national, or global challenges.",
       "official_url": "https://www.chevening.org/scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:04.972963+00:00"
+      "last_checked": "2026-12-23T03:53:13.004131+00:00"
     },
     {
       "id": "8b4e950eb100538375ff",
@@ -966,12 +968,12 @@
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "One year",
-      "description": "Chevening Scholarships allow exceptional individuals to study for a one-year master’s degree at a UK university. The programme is aimed at emerging leaders who have ambition, leadership qualities, and a passion for influencing positive change.",
+      "duration": "1 year",
+      "description": "Chevening Scholarships allow exceptional individuals to study for a one-year master’s degree at a UK university. Chevening enables outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK.",
       "official_url": "https://www.chevening.org/scholarships/who-can-apply/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:13.979415+00:00"
+      "last_checked": "2026-12-23T03:53:23.056795+00:00"
     },
     {
       "id": "c9f19032b4f2356c000e",
@@ -990,14 +992,14 @@
       "funding_type": [
         "scholarship"
       ],
-      "deadline": "October 2026",
-      "start_date": "September 2027",
+      "deadline": null,
+      "start_date": "2027-09-01",
       "duration": null,
-      "description": "Chevening Scholarships are the UK government’s global scholarship programme, funded by the Foreign, Commonwealth and Development Office (FCDO) and partner organisations. The awards offer financial support to study for a master’s degree at any UK university.",
+      "description": "Chevening Scholarships are the UK government's global scholarship programme, funded by the Foreign, Commonwealth and Development Office (FCDO) and partner organisations, offering the opportunity to study a one-year master's degree in the UK.",
       "official_url": "https://www.chevening.org/scholarships/application-timeline/",
-      "status": "upcoming",
+      "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:19.770983+00:00"
+      "last_checked": "2026-12-23T03:53:30.483169+00:00"
     },
     {
       "id": "15b2845ec047aa846682",
@@ -1042,11 +1044,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Chevening Fellowships are offered to mid-career professionals who have reached a position of influence and want to increase their knowledge, networks, and potential through tailored short courses, research, or professional placements at UK institutions.",
+      "description": "Chevening Fellowships are offered to mid-career professionals who have reached a position of influence and want to increase their knowledge, networks, and potential through tailored short courses, research, or professional placements at UK institutions. Fellowships provide dynamic training, professional development, and research opportunities relevant to professional interests and the UK’s international strategic priorities.",
       "official_url": "https://www.chevening.org/fellowships/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:27:25.878312+00:00"
+      "last_checked": "2026-12-23T03:53:53.188327+00:00"
     },
     {
       "id": "f68a8c9914d211285a8e",
@@ -1072,11 +1074,11 @@
       "official_url": "https://www.chevening.org/fellowships/find-a-programme/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:27:31.316310+00:00"
+      "last_checked": "2026-12-23T03:57:47.516965+00:00"
     },
     {
       "id": "ced1d60721e7ca99d230",
-      "title": "Chevening Fellowships",
+      "title": "Chevening Fellowship",
       "provider": "Foreign, Commonwealth and Development Office (FCDO)",
       "source": "Chevening",
       "source_type": "official",
@@ -1084,12 +1086,10 @@
         "United Kingdom"
       ],
       "eligible_countries": [],
-      "degree_levels": [
-        "Professional development"
-      ],
+      "degree_levels": [],
       "fields": [],
       "funding_type": [
-        "Fellowship"
+        "fellowship"
       ],
       "deadline": null,
       "start_date": null,
@@ -1098,7 +1098,7 @@
       "official_url": "https://www.chevening.org/fellowships/who-can-apply/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:36.709635+00:00"
+      "last_checked": "2026-12-23T03:57:52.974806+00:00"
     },
     {
       "id": "04ebf5184032620406ae",
@@ -1130,7 +1130,208 @@
       "destination_countries": [
         "United Kingdom"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herzegovina",
+        "Botswana",
+        "Brazil",
+        "British Virgin Islands",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cambodia",
+        "Canada",
+        "Cape Verde",
+        "Cayman Islands",
+        "Central African Republic",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Cook Islands",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Democratic Republic of the Congo",
+        "Djibouti",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Estonia",
+        "Eswatini",
+        "Ethiopia",
+        "Falkland Islands",
+        "Fiji",
+        "Finland",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Gibraltar",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guatemala",
+        "Guinea",
+        "Guinea Bissau",
+        "Guyana",
+        "Haiti",
+        "Holy See",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Islands",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Republic of Congo",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "Saint Helena; Ascension; and Tristan da Cunha",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Samoa",
+        "San Marino",
+        "Sao Tome and Principe",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Sierra Leone",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Islands",
+        "Somalia",
+        "South Africa",
+        "South Caucasus",
+        "South Korea",
+        "South Sudan",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "The Kingdom of Denmark",
+        "The Netherlands",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkiye",
+        "Turkmenistan",
+        "Turks and Caicos Islands",
+        "Tuvalu",
+        "Uganda",
+        "Ukraine",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Venezuela",
+        "Vietnam",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe"
+      ],
       "degree_levels": [
         "Master's"
       ],
@@ -1140,12 +1341,12 @@
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "one-year",
-      "description": "Chevening Scholarships allow exceptional individuals to study for a one-year master’s degree at a UK university. The program is aimed at emerging leaders with ambition, leadership qualities, and a passion for influencing positive change in their home countries.",
+      "duration": "1 year",
+      "description": "Chevening Scholarships allow exceptional individuals to study for a one-year master’s degree at a UK university. The programme is aimed at emerging leaders who have a passion for influencing positive change in their home countries.",
       "official_url": "https://www.chevening.org/who-can-apply",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:45.939202+00:00"
+      "last_checked": "2026-12-23T03:58:00.840475+00:00"
     },
     {
       "id": "88f98d282f455c930b10",
@@ -1172,11 +1373,11 @@
       "deadline": null,
       "start_date": null,
       "duration": "1 year",
-      "description": "The Chevening SIDS Scholarship is an opportunity for outstanding individuals from Small Island Developing States (SIDS) to pursue a one-year master’s degree in the UK. It includes standard Chevening Scholarship benefits with additional exclusive events and networking opportunities.",
+      "description": "The Chevening SIDS Scholarship is an opportunity for outstanding individuals from Small Island Developing States (SIDS) to pursue a one-year master’s degree in the UK. It offers the standard benefits of a Chevening Scholarship with additional opportunities including exclusive events and networking.",
       "official_url": "https://www.chevening.org/sids-chevening-scholarship",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:27:51.535107+00:00"
+      "last_checked": "2026-12-23T03:58:06.156433+00:00"
     },
     {
       "id": "61642fa7eeb0bbb18448",
@@ -1301,7 +1502,7 @@
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:28:11.668536+00:00"
+      "last_checked": "2026-12-23T03:58:21.520115+00:00"
     },
     {
       "id": "e380b5fe15691966d0b3",
@@ -1310,7 +1511,7 @@
       "source": "Commonwealth Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "United Kingdom"
+        "UK"
       ],
       "eligible_countries": [],
       "degree_levels": [
@@ -1327,7 +1528,7 @@
       "official_url": "https://cscuk.fcdo.gov.uk/about-us/scholarships-and-fellowships/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:28:17.001759+00:00"
+      "last_checked": "2026-12-23T03:58:26.863023+00:00"
     },
     {
       "id": "82818f7bd3e8a2594196",
@@ -1340,21 +1541,21 @@
       ],
       "eligible_countries": [],
       "degree_levels": [
-        "Doctoral"
+        "Doctorate"
       ],
       "fields": [],
       "funding_type": [
-        "prize",
-        "grant"
+        "Grant",
+        "Prize"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The CSC Research Impact Awards (RIA) celebrate the research and publication endeavours of Commonwealth Scholars and Alumni at the early and mid-career researcher stages. The awards are offered through two streams: the CSC Research Output award stream for current doctoral Scholars and alumni up to five years post-thesis submission, and the Taylor & Francis CSC Research Implementation and Uptake award stream for alumni 6-10 years post-thesis submission. Prizes include conference grants and monetary awards.",
+      "description": "The CSC Research Impact Awards celebrate the research and publication endeavours of Commonwealth Scholars and Alumni at the early and mid-career researcher stages. The awards are offered through two streams: The CSC Research Output award for current doctoral scholars and alumni up to five years post-thesis submission, and the Taylor & Francis CSC Research Implementation and Uptake award for alumni 6-10 years post-thesis submission.",
       "official_url": "https://cscuk.fcdo.gov.uk/csc-research-impact-awards-2/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:28:25.057550+00:00"
+      "last_checked": "2026-12-23T03:58:32.560536+00:00"
     },
     {
       "id": "897d61d0e9f1dc613eff",
@@ -1365,14 +1566,9 @@
       "destination_countries": [
         "United Kingdom"
       ],
-      "eligible_countries": [
-        "Low income countries",
-        "Middle income countries"
-      ],
+      "eligible_countries": [],
       "degree_levels": [],
-      "fields": [
-        "Professional development"
-      ],
+      "fields": [],
       "funding_type": [
         "Fellowship"
       ],
@@ -1383,7 +1579,7 @@
       "official_url": "https://cscuk.fcdo.gov.uk/host-organisations/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:28:30.408962+00:00"
+      "last_checked": "2026-12-23T03:58:37.861574+00:00"
     },
     {
       "id": "a9b2791e809af596837b",
@@ -1483,12 +1679,12 @@
     },
     {
       "id": "c942b346b13edfe354e4",
-      "title": "Commonwealth Fellowship Programme (2026/27)",
+      "title": "Commonwealth Fellowship Programme (non-ODA countries)",
       "provider": "Commonwealth Scholarship Commission in the UK (CSC)",
       "source": "Commonwealth Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "UK"
+        "United Kingdom"
       ],
       "eligible_countries": [
         "Anguilla",
@@ -1512,7 +1708,9 @@
         "Trinidad and Tobago",
         "Turks and Caicos Islands"
       ],
-      "degree_levels": [],
+      "degree_levels": [
+        "Postdoctoral"
+      ],
       "fields": [
         "Science and technology for development",
         "Improving population health, health systems and capacity",
@@ -1522,21 +1720,21 @@
         "Access, inclusion and opportunity"
       ],
       "funding_type": [
-        "fellowship"
+        "Fellowship"
       ],
       "deadline": "2026-11-05",
       "start_date": "2027-03-01",
-      "duration": "up to three months",
-      "description": "The Commonwealth Fellowship Programme offers Professional Fellowships for mid-career professionals and Academic Fellowships for PhD holders from eligible non-ODA Commonwealth countries. Fellows undertake professional development or academic skills update/knowledge exchange at a UK host organisation. The programme aims to have a developmental impact upon the fellow's return home.",
+      "duration": "Up to three months",
+      "description": "The Commonwealth Fellowship Programme offers Professional Fellowships for mid-career professionals and Academic Fellowships for academic staff to undertake professional development, skills updates, and knowledge exchange at a UK host organization. The program aims to create developmental impact upon the Fellow's return home and covers return airfare, visa fees, a monthly stipend, and an arrival allowance.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-fellowships-information-for-candidates/",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:28:36.897905+00:00"
+      "last_checked": "2026-12-23T03:58:44.978640+00:00"
     },
     {
       "id": "d217440bd76e3cd3fed1",
       "title": "Commonwealth Startup Fellowships",
-      "provider": "Commonwealth Scholarship Commission in the UK (CSC)",
+      "provider": "Commonwealth Scholarship Commission in the UK",
       "source": "Commonwealth Scholarships",
       "source_type": "official",
       "destination_countries": [
@@ -1594,17 +1792,17 @@
         "Entrepreneurship"
       ],
       "funding_type": [
-        "fellowship",
-        "grant"
+        "Fellowship",
+        "Grant"
       ],
       "deadline": null,
       "start_date": "2026-11-16",
       "duration": "6 months",
-      "description": "Commonwealth Startup Fellowships are designed to ignite and elevate high-potential startups from low and middle income Commonwealth countries. The programme includes a combination of immersive in-person experiences (a bootcamp in Ghana and a capstone week in London) and online learning to provide participants with skills and a global network.",
+      "description": "Commonwealth Startup Fellowships are designed to ignite and elevate high-potential startups from low and middle income Commonwealth countries. The programme includes a combination of immersive in-person experiences (bootcamp in Ghana and capstone week in the UK) and online learning to help entrepreneurs scale their businesses, pitch effectively, and drive job creation.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-startup-fellowship-information-for-candidates/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:28:43.015231+00:00"
+      "last_checked": "2026-12-23T03:58:51.273914+00:00"
     },
     {
       "id": "67e04fc4fb9576acdea3",
@@ -1613,7 +1811,7 @@
       "source": "Commonwealth Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "UK"
+        "United Kingdom"
       ],
       "eligible_countries": [],
       "degree_levels": [],
@@ -1626,16 +1824,16 @@
         "Access, inclusion and opportunity"
       ],
       "funding_type": [
-        "fellowship"
+        "Fellowship"
       ],
       "deadline": "2026-09-24",
       "start_date": "2027-03",
       "duration": "6 weeks to 3 months",
-      "description": "Commonwealth Professional Fellowships are for mid-career professionals from eligible Commonwealth countries to undertake a programme of professional development at a UK host organisation working in their sector. The programme aims to provide a period of professional development that will have a developmental impact upon the Fellow's return home.",
+      "description": "Commonwealth Professional Fellowships are for mid-career professionals from eligible Commonwealth countries to undertake a programme of professional development at a UK host organisation working in their sector. The fellowships aim to provide professional experience and exchange, having a developmental impact upon the Fellow's return home.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-professional-fellowships-information-for-uk-host-organisations/",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:28:52.341954+00:00"
+      "last_checked": "2026-12-23T03:58:57.005929+00:00"
     },
     {
       "id": "6304921611cddfdfff50",
@@ -1675,11 +1873,11 @@
       "deadline": null,
       "start_date": null,
       "duration": "36 months",
-      "description": "Commonwealth PhD Scholarships are for applicants from least developed countries and vulnerable states in the Commonwealth for full-time doctoral study at a UK university, aimed at high-quality graduates with the potential to undertake world-class research of a developmental nature.",
+      "description": "Commonwealth PhD Scholarships are for applicants from least developed countries and vulnerable states in the Commonwealth for full-time doctoral study at a UK university, aimed at contributing to development needs by supporting research with developmental impact.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:00.047445+00:00"
+      "last_checked": "2026-12-23T03:59:02.595429+00:00"
     },
     {
       "id": "547108af46cc80891ad7",
@@ -1736,7 +1934,6 @@
         "Zambia"
       ],
       "degree_levels": [
-        "Postgraduate",
         "Master's"
       ],
       "fields": [],
@@ -1746,11 +1943,11 @@
       "deadline": null,
       "start_date": null,
       "duration": "12 months",
-      "description": "The Commonwealth Shared Scholarship programme is a Master’s programme for high-quality postgraduate students from Least Developed and middle-income countries who would not otherwise afford to study in the UK. Scholarships are for approved Master’s courses at participating UK universities that contribute to the development needs of Commonwealth countries.",
+      "description": "The Commonwealth Shared Scholarship programme provides funding for high-quality postgraduate students from Least Developed and middle-income countries to study for a Master's degree at participating UK universities. The scholarship covers tuition fees, airfare, a monthly stipend, and other associated costs.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:07.489970+00:00"
+      "last_checked": "2026-12-23T03:59:08.623049+00:00"
     },
     {
       "id": "4c5f7619f5fe4c3a0598",
@@ -1814,13 +2011,13 @@
         "scholarship"
       ],
       "deadline": null,
-      "start_date": "2027-09",
+      "start_date": null,
       "duration": null,
-      "description": "Commonwealth Master’s Scholarships enable talented and motivated individuals from low and middle income Commonwealth countries to gain the knowledge and skills required for sustainable development, through full-time taught Master’s study at a UK university.",
+      "description": "Commonwealth Master’s Scholarships are for candidates from eligible low and middle income Commonwealth countries to undertake full-time taught Master’s study at a UK university, aimed at those who could not otherwise afford to study in the UK.",
       "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:13.698839+00:00"
+      "last_checked": "2026-12-23T03:59:14.363843+00:00"
     },
     {
       "id": "fefe5c31c35b95ee82d4",
@@ -1837,16 +2034,16 @@
       ],
       "fields": [],
       "funding_type": [
-        "Fully-funded"
+        "Scholarship"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Rhodes Scholarship is a fully-funded postgraduate award which enables talented people from around the world to study at the University of Oxford.",
+      "description": "The Rhodes Scholarship is an international graduate scholarship programme that enables outstanding students from around the world to study at the University of Oxford.",
       "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:29.624795+00:00"
+      "last_checked": "2026-12-23T04:04:37.926355+00:00"
     },
     {
       "id": "fe81bc5aab37213a78d1",
@@ -1868,11 +2065,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Rhodes Scholarship is a postgraduate opportunity to join outstanding people from around the world to study at the University of Oxford. Selection is based on literary and scholastic attainments, energy to use one's talents to the full, truth, courage, devotion to duty, and moral force of character.",
+      "description": "The Rhodes Scholarship is a postgraduate opportunity for students to study at the University of Oxford. The selection is based on academic excellence, energy to use one's talents to the full, truth, courage, devotion to duty, and moral force of character.",
       "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/selection-criteria/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:40.389130+00:00"
+      "last_checked": "2026-12-23T03:59:40.968613+00:00"
     },
     {
       "id": "6c08781642519bdd58c5",
@@ -1894,67 +2091,14 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Rhodes Scholarship is a life-changing postgraduate opportunity to join outstanding people from around the world to study at the University of Oxford.",
+      "description": "The Rhodes Scholarship is a postgraduate opportunity to join outstanding people from around the world to study at the University of Oxford.",
       "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:45.772682+00:00"
+      "last_checked": "2026-12-23T03:59:46.261894+00:00"
     },
     {
       "id": "cf3e3bcc63966e9ac2e1",
-      "title": "Rhodes Scholarship",
-      "provider": "Rhodes Trust",
-      "source": "Rhodes Scholarships",
-      "source_type": "official",
-      "destination_countries": [
-        "United Kingdom"
-      ],
-      "eligible_countries": [],
-      "degree_levels": [
-        "postgraduate"
-      ],
-      "fields": [],
-      "funding_type": [
-        "scholarship"
-      ],
-      "deadline": null,
-      "start_date": null,
-      "duration": null,
-      "description": "The Rhodes Scholarship is a postgraduate opportunity to study at the University of Oxford, bringing together exceptional people from around the world.",
-      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/information-sessions/",
-      "status": "unknown",
-      "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:50.905918+00:00"
-    },
-    {
-      "id": "d7a2343b8f15cbc25c00",
-      "title": "The Rhodes Scholarship",
-      "provider": "The Rhodes Trust",
-      "source": "Rhodes Scholarships",
-      "source_type": "official",
-      "destination_countries": [
-        "United Kingdom"
-      ],
-      "eligible_countries": [],
-      "degree_levels": [
-        "Postgraduate"
-      ],
-      "fields": [],
-      "funding_type": [
-        "Tuition waiver",
-        "Stipend"
-      ],
-      "deadline": null,
-      "start_date": null,
-      "duration": "2 years",
-      "description": "The Rhodes Scholarship is a fully funded, full-time postgraduate award which enables talented people from around the world to study at the University of Oxford. It covers Oxford University course fees, an annual stipend for living expenses, the application fee to the University of Oxford, student visa fees, the International Health Surcharge, and two economy class flights to and from the UK.",
-      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/faqs/",
-      "status": "open",
-      "listing_type": "program",
-      "last_checked": "2026-12-22T18:29:56.247027+00:00"
-    },
-    {
-      "id": "ad240fa04ee693b48958",
       "title": "Rhodes Scholarship",
       "provider": "Rhodes Trust",
       "source": "Rhodes Scholarships",
@@ -1973,11 +2117,63 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Rhodes Scholarship is a fully-funded postgraduate award which enables talented people from around the world to study full-time at the University of Oxford. It is merit-based and designed to develop public-spirited leaders.",
-      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/information-for-academic-advisors/",
+      "description": "The Rhodes Scholarship is a postgraduate opportunity to study at the University of Oxford, bringing together outstanding people from around the world.",
+      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/information-sessions/",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:30:02.154804+00:00"
+      "last_checked": "2026-12-23T03:59:51.615263+00:00"
+    },
+    {
+      "id": "d7a2343b8f15cbc25c00",
+      "title": "Rhodes Scholarship",
+      "provider": "The Rhodes Trust",
+      "source": "Rhodes Scholarships",
+      "source_type": "official",
+      "destination_countries": [
+        "United Kingdom"
+      ],
+      "eligible_countries": [],
+      "degree_levels": [
+        "postgraduate"
+      ],
+      "fields": [],
+      "funding_type": [
+        "scholarship"
+      ],
+      "deadline": null,
+      "start_date": null,
+      "duration": "2 years",
+      "description": "The Rhodes Scholarship is a fully funded, full-time postgraduate award which enables talented people from around the world to study at the University of Oxford. It covers Oxford University course fees, an annual stipend for living expenses, the application fee for Oxford, student visa fees, the International Health Surcharge, and two economy class flights to and from the UK.",
+      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/faqs/",
+      "status": "open",
+      "listing_type": "program",
+      "last_checked": "2026-12-23T03:59:57.154924+00:00"
+    },
+    {
+      "id": "ad240fa04ee693b48958",
+      "title": "Rhodes Scholarship",
+      "provider": "Rhodes Trust",
+      "source": "Rhodes Scholarships",
+      "source_type": "official",
+      "destination_countries": [
+        "United Kingdom"
+      ],
+      "eligible_countries": [],
+      "degree_levels": [
+        "postgraduate"
+      ],
+      "fields": [],
+      "funding_type": [
+        "scholarship"
+      ],
+      "deadline": null,
+      "start_date": null,
+      "duration": null,
+      "description": "The Rhodes Scholarship is a fully-funded, merit-based international postgraduate award for students to study at the University of Oxford. It is designed to develop public-spirited leaders and promotes international understanding. Scholars are selected based on academic excellence, energy to use one's talents, truth, courage, devotion to duty, and moral force of character.",
+      "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/information-for-academic-advisors/",
+      "status": "unknown",
+      "listing_type": "program",
+      "last_checked": "2026-12-23T04:04:32.682787+00:00"
     },
     {
       "id": "d51efa6953396660fba7",
@@ -2028,11 +2224,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Rhodes Scholarship is a postgraduate opportunity to study at the University of Oxford. It is a merit-based scholarship that selects individuals based on academic excellence, energy, strength of character, and leadership potential. The provided page specifically details the institutional certification and endorsement requirements for applicants from Canada and the United States.",
+      "description": "The Rhodes Scholarship is a life-changing postgraduate opportunity to join outstanding people from around the world to study at the University of Oxford. It is a merit scholarship based on academic excellence, energy to use one's talents, character, and leadership potential.",
       "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/institutional-certifications-endorsements/",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:30:13.481979+00:00"
+      "last_checked": "2026-12-23T04:04:43.463024+00:00"
     },
     {
       "id": "c8bf31ae4c74a74e782a",
@@ -2139,8 +2335,8 @@
     },
     {
       "id": "a15a5e8218d7d1673dbb",
-      "title": "Rhodes Scholarship",
-      "provider": "Rhodes Trust",
+      "title": "The Rhodes Scholarship",
+      "provider": "The Rhodes Trust",
       "source": "Rhodes Scholarships",
       "source_type": "official",
       "destination_countries": [
@@ -2156,12 +2352,12 @@
       ],
       "deadline": null,
       "start_date": null,
-      "duration": null,
-      "description": "The Rhodes Scholarship is an international postgraduate award for study at the University of Oxford. This page provides guidance for referees supporting applicants.",
+      "duration": "Two or more years",
+      "description": "The Rhodes Scholarship is a fully-funded, merit-based postgraduate award for study at the University of Oxford. It covers course fees, an annual stipend, visa fees, the International Health Surcharge, and two economy class flights to/from the UK.",
       "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
-      "status": "unknown",
+      "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:30:07.532720+00:00"
+      "last_checked": "2026-12-23T03:59:34.702197+00:00"
     },
     {
       "id": "2161d0f7c4da10e5bac0",
@@ -2278,7 +2474,7 @@
     },
     {
       "id": "af0ff76065d5a162d564",
-      "title": "Swiss Government Excellence Scholarships (Research Fellowship)",
+      "title": "Swiss Government Excellence Scholarships (Research Scholarships)",
       "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS)",
       "source": "Swiss Government Excellence Scholarships",
       "source_type": "official",
@@ -2287,7 +2483,7 @@
       ],
       "eligible_countries": [],
       "degree_levels": [
-        "PhD"
+        "Postgraduate"
       ],
       "fields": [],
       "funding_type": [
@@ -2296,11 +2492,11 @@
       "deadline": null,
       "start_date": "2027-09-01",
       "duration": "12 months",
-      "description": "The Swiss Government Excellence Research Fellowship enables selected applicants to carry out a one-year research project as part of their doctoral studies at a Swiss higher education institution or recognised research institute. It is intended for highly qualified early-career researchers from all academic fields who are pursuing a PhD in a country other than Switzerland.",
+      "description": "Research scholarships for postgraduate researchers to conduct a research project at a Swiss cantonal university, university of applied sciences, federal institute of technology, or research institute within the ETH Domain. Requires an academic supervisor in Switzerland.",
       "official_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance#Research-scholarships",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:50:25.840577+00:00"
+      "last_checked": "2026-12-23T04:05:00.191856+00:00"
     },
     {
       "id": "5c21865966ad757ad726",
@@ -2516,7 +2712,7 @@
     {
       "id": "9239fbc53551e3c5923f",
       "title": "Swiss Government Excellence Scholarships",
-      "provider": "Swiss Confederation (Federal Commission for Scholarships for Foreign Students - FCS)",
+      "provider": "Federal Commission for Scholarships for Foreign Students (FCS aka ESKAS)",
       "source": "Swiss Government Excellence Scholarships",
       "source_type": "official",
       "destination_countries": [
@@ -2525,11 +2721,11 @@
       "eligible_countries": [],
       "degree_levels": [
         "Postgraduate",
-        "Master's"
+        "Master"
       ],
       "fields": [
-        "Research",
-        "Artistic"
+        "Any discipline",
+        "Artistic fields"
       ],
       "funding_type": [
         "Scholarship"
@@ -2537,11 +2733,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Swiss Government Excellence Scholarships are awarded to encourage international exchange and research cooperation. The program includes Research scholarships for postgraduate researchers and Art scholarships for students pursuing an initial Master's degree in an artistic field.",
+      "description": "The Swiss Government Excellence Scholarships are awarded to talented early career researchers (ECRs) from abroad who have completed their Master's degree, and to students pursuing an initial Master’s degree in an artistic field. The program covers research scholarships at Swiss cantonal universities, universities of applied sciences, federal institutes of technology, and research institutes within the ETH Domain, as well as art scholarships for specific countries.",
       "official_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
       "status": "upcoming",
       "listing_type": "program",
-      "last_checked": "2026-12-22T04:44:01.539612+00:00"
+      "last_checked": "2026-12-23T04:04:54.855411+00:00"
     },
     {
       "id": "520c61a8797df04f59f2",
@@ -2555,21 +2751,20 @@
       "eligible_countries": [],
       "degree_levels": [
         "PhD",
-        "Research",
-        "Art"
+        "Research"
       ],
       "fields": [],
       "funding_type": [
-        "Scholarship"
+        "scholarship"
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "12-36 months",
-      "description": "The Swiss Government Excellence Scholarships are awarded by the Swiss Confederation to encourage international exchange and research cooperation. The scholarships are aimed at researchers and artists from over 180 countries for PhD, research, or arts programs at Swiss higher education institutions.",
+      "duration": "12 months for research visits, up to 36 months for PhD students",
+      "description": "The Swiss Confederation awards Government Excellence Scholarships to encourage international exchange and research cooperation between Switzerland and over 180 other countries. The scholarships support doctoral students and researchers.",
       "official_url": "https://www.sbfi.admin.ch/en/faq-swiss-government-excellence-scholarships",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:50:31.387663+00:00"
+      "last_checked": "2026-12-23T04:05:05.610532+00:00"
     },
     {
       "id": "849b6baed6127ba00161",
@@ -2627,17 +2822,17 @@
       ],
       "funding_type": [
         "Tuition waiver",
-        "Monthly allowance",
+        "Stipend",
         "Travel grant"
       ],
       "deadline": "2027-02-24",
       "start_date": null,
       "duration": "1-2 years",
-      "description": "The SI Scholarship for Global Professionals is a fully-funded scholarship for master’s studies in Sweden. It covers tuition fees, a monthly living allowance of SEK 12,000, and a travel grant. Recipients also gain access to the SI Network for Global Professionals.",
+      "description": "A fully-funded scholarship for master’s studies in Sweden for global professionals aimed at strengthening leadership skills and sustainable development in their home countries.",
       "official_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
       "status": "upcoming",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:53:24.961543+00:00"
+      "last_checked": "2026-12-23T04:07:33.195566+00:00"
     },
     {
       "id": "4230694cba1d437aafe6",
@@ -2781,22 +2976,22 @@
         "Mathematics"
       ],
       "funding_type": [
-        "tuition waiver",
-        "stipend",
-        "travel grant"
+        "Tuition waiver",
+        "Monthly allowance",
+        "Travel grant"
       ],
       "deadline": "2027-02-24",
       "start_date": null,
-      "duration": null,
-      "description": "A competitive fully-funded scholarship for women from selected countries in Africa and Asia to pursue STEM-related master’s studies in Sweden. The scholarship covers full tuition fees, a monthly living allowance of SEK 12,000, and a one-time travel grant of SEK 15,000. It includes membership in the SI Network for Global Professionals.",
+      "duration": "1-2 years",
+      "description": "The Pioneering Women in STEM scholarship is a fully-funded program for women from specific countries in Africa and Asia to pursue master's studies in Sweden. The scholarship includes full tuition coverage, a monthly allowance of SEK 12,000 for living expenses, and a one-time travel grant of SEK 15,000.",
       "official_url": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
       "status": "upcoming",
       "listing_type": "program",
-      "last_checked": "2026-12-20T16:35:18.687615+00:00"
+      "last_checked": "2026-12-23T04:07:40.278008+00:00"
     },
     {
       "id": "fe44a3faa7ab4760f5c8",
-      "title": "Global Professionals",
+      "title": "SI Scholarship for Global Professionals",
       "provider": "Swedish Institute (SI)",
       "source": "Swedish Institute",
       "source_type": "official",
@@ -2809,21 +3004,21 @@
       ],
       "fields": [],
       "funding_type": [
-        "Fully funded scholarship"
+        "Fully funded"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "A fully funded scholarship for professionals who want to advance sustainable growth and drive societal change in their home country, while developing professionally, academically and building long-lasting relations with Sweden.",
+      "description": "A fully funded scholarship for professionals who want to advance sustainable growth and drive societal change in their home country, while developing professionally and academically in Sweden.",
       "official_url": "https://si.se/en/apply/scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:53:13.066834+00:00"
+      "last_checked": "2026-12-23T04:07:14.850994+00:00"
     },
     {
       "id": "5baedaa1734fe9da48e3",
-      "title": "France Excellence Eiffel",
-      "provider": "French Ministry for Europe and Foreign Affairs",
+      "title": "France Excellence Eiffel scholarship program",
+      "provider": "French Foreign Ministry",
       "source": "Eiffel Excellence Scholarship",
       "source_type": "official",
       "destination_countries": [
@@ -2841,11 +3036,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The France Excellence Eiffel scholarship program is intended for foreign students pursuing Master's or Doctoral level studies in France.",
+      "description": "The France Excellence Eiffel scholarship program is a tool developed by the Ministry for Europe and Foreign Affairs to enable French higher education institutions to attract top foreign students to enroll in their master's and doctoral programs.",
       "official_url": "http://www.campusfrance.org/en/eiffel",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:53:50.062413+00:00"
+      "last_checked": "2026-12-23T04:07:58.371782+00:00"
     },
     {
       "id": "481dce5f641e8b6ad022",
@@ -2868,11 +3063,11 @@
       "deadline": "2027-01-06",
       "start_date": null,
       "duration": null,
-      "description": "The Eiffel Excellence Scholarship Program was established by the French Ministry for Europe and Foreign Affairs to enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs. It targets future foreign decision-makers in the private and public sectors. Applicants must be up to 29 years old for master’s level and up to 35 years old for PhD level. Applications must be submitted by French higher education institutions.",
+      "description": "The Eiffel Excellence Scholarship Program was established by the French Ministry for Europe and Foreign Affairs to enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs. It targets future foreign decision-makers in the private and public sectors. Applicants must be up to 29 years old for the master's level and up to 35 years old for the PhD level. Only applications submitted by French higher education institutions are accepted.",
       "official_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:53:44.174320+00:00"
+      "last_checked": "2026-12-23T04:07:52.917878+00:00"
     },
     {
       "id": "55ced32933dad3542670",
@@ -2895,11 +3090,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The France Excellence Eiffel Scholarship program is a prestigious award provided by the French Ministry for Europe and Foreign Affairs to support international students selected by French institutions to pursue Master's or Doctoral studies. The scholarship provides a monthly living allowance, coverage for certain travel expenses, and health insurance, among other benefits.",
+      "description": "The France Excellence Eiffel scholarship program provides support to foreign students selected by French institutions to pursue Master's or Doctoral level studies in France. It covers a monthly living allowance, travel expenses, health insurance, and tuition exemption.",
       "official_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:54:38.760139+00:00"
+      "last_checked": "2026-12-23T04:08:13.283395+00:00"
     },
     {
       "id": "6d940486fafe7147022e",
@@ -2955,25 +3150,27 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Government of Ireland International Education Scholarship (GOI-IES) programme supports high-calibre international students who wish to study at National Framework of Qualifications (NFQ) levels 9 or 10 in Ireland. The programme attracts exceptional students with the potential to become future leaders, researchers, innovators and changemakers.",
+      "description": "The Government of Ireland International Education Scholarship (GOI-IES) programme supports high-calibre international students who wish to study at National Framework of Qualifications (NFQ) levels 9 or 10 in Ireland. The programme attracts talented students from around the world to become future leaders, researchers, innovators and changemakers.",
       "official_url": "https://hea.ie/policy/internationalisation/goi-ies/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:56:20.055452+00:00"
+      "last_checked": "2026-12-23T04:08:37.159460+00:00"
     },
     {
       "id": "057250e9a415fca0fec7",
       "title": "SUSI (Student Universal Support Ireland) Grant",
-      "provider": "Student Universal Support Ireland",
+      "provider": "Student Universal Support Ireland (SUSI)",
       "source": "Government of Ireland International Education Scholarships",
       "source_type": "official",
       "destination_countries": [
         "Ireland"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "Ireland"
+      ],
       "degree_levels": [
-        "Higher Education",
-        "Further Education"
+        "higher education",
+        "further education"
       ],
       "fields": [],
       "funding_type": [
@@ -2982,11 +3179,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "SUSI (Student Universal Support Ireland) is Ireland’s single national awarding authority for all higher and further education grants. Support is available to eligible students in approved full-time third-level education in Ireland and, in some cases, for students studying outside of Ireland.",
+      "description": "SUSI (Student Universal Support Ireland) is Ireland’s single national awarding authority for all higher and further education grants. Support is available to all types of students, from school leavers to mature students returning to education for approved full-time third-level education in Ireland and, in some cases, outside of Ireland.",
       "official_url": "https://susi.ie",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:56:41.908446+00:00"
+      "last_checked": "2026-12-23T04:28:46.558208+00:00"
     },
     {
       "id": "f7a14b827eef9d908f23",
@@ -2998,36 +3195,33 @@
         "Ireland",
         "EU",
         "EEA",
-        "UK",
-        "Switzerland"
+        "Switzerland",
+        "United Kingdom"
       ],
       "eligible_countries": [
         "Ireland",
         "EU",
         "EEA",
-        "UK",
-        "Switzerland"
+        "Switzerland",
+        "United Kingdom"
       ],
       "degree_levels": [
-        "Post-leaving certificate",
         "Undergraduate",
         "Postgraduate",
         "Doctoral"
       ],
       "fields": [],
       "funding_type": [
-        "Support services",
-        "Assistive technology",
-        "Non-medical help"
+        "grant"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Fund for Students with Disabilities (FSD) assists higher education institutions in ensuring students with disabilities have the necessary assistance and equipment to access, participate in, and complete their chosen course of study. Funding is allocated to the college to provide supports such as assistive technology, personal assistants, notetakers, and academic support. Individual students do not apply directly to the HEA; they must register with the disability or access office in their college.",
+      "description": "The Fund for Students with Disabilities (FSD) assists higher education institutions in ensuring students with disabilities have the necessary assistance and equipment to access, participate in, and complete their chosen course of study. Funding is allocated directly to the college to provide supports such as assistive technology, non-medical helpers, and academic/learning support.",
       "official_url": "https://hea.ie/funding-governance-performance/funding/student-finance/fund-for-students-with-disabilities/",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:56:47.724225+00:00"
+      "last_checked": "2026-12-23T04:28:52.120721+00:00"
     },
     {
       "id": "36b79b5a8e186254d685",
@@ -3425,22 +3619,22 @@
       "eligible_countries": [],
       "degree_levels": [
         "Undergraduate",
-        "Master",
-        "Doctoral",
-        "Non-degree"
+        "Graduate",
+        "Technical/Vocational"
       ],
       "fields": [],
       "funding_type": [
-        "scholarship"
+        "Scholarship",
+        "Tuition waiver"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Japanese Government (MEXT) Scholarship program offers seven types of scholarships: Research students, Teacher training students, Undergraduate students, Japanese studies students, College of technology students, Specialized training college students, and Young Leaders Program (YLP) students. Applications are processed through either embassy recommendation or university recommendation.",
+      "description": "The Japanese Government (MEXT) Scholarship program offers seven types of scholarships: Research students, Teacher training students, Undergraduate students, Japanese studies students, College of technology students, Specialized training college students, and Young Leaders Program (YLP) students. Applications are managed via embassy recommendation or university recommendation.",
       "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:57:38.441149+00:00"
+      "last_checked": "2026-12-23T04:29:36.185743+00:00"
     },
     {
       "id": "db58f31b7b7d8347ab28",
@@ -3522,19 +3716,16 @@
       ],
       "fields": [],
       "funding_type": [
-        "Airfare",
-        "Language training fees",
-        "Tuition",
-        "Monthly allowance"
+        "Scholarship"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "GKS is a government-invited scholarship program aimed at building international networks and fostering global talent by inviting outstanding individuals worldwide. The program provides financial support for airfare, Korean language training fees, tuition, and a monthly allowance.",
+      "description": "The Global Korea Scholarship (GKS) is a government-invited scholarship program that provides financial support for airfare, Korean language training fees, tuition, and a monthly allowance to outstanding international students.",
       "official_url": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:06.983090+00:00"
+      "last_checked": "2026-12-23T04:30:11.420720+00:00"
     },
     {
       "id": "0cf4a8be3e95711a6435",
@@ -3554,26 +3745,26 @@
       ],
       "fields": [
         "Humanities",
-        "Social sciences",
-        "Natural sciences",
+        "Social Sciences",
+        "Natural Sciences",
         "Arts",
-        "Physical education",
-        "Science and engineering"
+        "Physical Education",
+        "Science and Engineering"
       ],
       "funding_type": [
+        "Full scholarship",
         "Tuition waiver",
-        "Monthly allowance",
-        "Airfare",
-        "Language training fees"
+        "Stipend",
+        "Airfare"
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "1 year of language training + degree program duration (varies by level)",
-      "description": "A government-invited scholarship degree program aimed at fostering global talent by inviting outstanding international students to pursue higher education in Korea, including Korean language training and degree programs.",
+      "duration": "1 year of Korean language training + degree program duration (varies by degree level)",
+      "description": "The GKS (Global Korea Scholarship) Program is a government-invited scholarship degree program aimed at fostering global talent and establishing international networks by inviting outstanding students from around the world to pursue degrees in Korea.",
       "official_url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:12.570119+00:00"
+      "last_checked": "2026-12-23T04:30:16.904348+00:00"
     },
     {
       "id": "7bcce6949ff571b1eb17",
@@ -3807,7 +3998,7 @@
     {
       "id": "1b39c9a9291367546d8a",
       "title": "GKS (Global Korea Scholarship) Program",
-      "provider": "Korean Government",
+      "provider": "Korean Government (NIIED)",
       "source": "Global Korea Scholarship",
       "source_type": "official",
       "destination_countries": [
@@ -3822,25 +4013,26 @@
       ],
       "fields": [
         "Humanities",
-        "Social Studies",
-        "Natural Sciences",
-        "Arts and Physical Education",
-        "Science and Engineering"
+        "Social studies",
+        "Natural sciences",
+        "Arts",
+        "Physical education",
+        "Engineering"
       ],
       "funding_type": [
-        "Tuition waiver",
-        "Monthly allowance",
+        "Tuition",
         "Airfare",
+        "Monthly allowance",
         "Language training fees"
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "1 year (language training) + 2-6 years (degree program depending on level)",
-      "description": "A government-invited scholarship degree program aimed at fostering global talent and establishing international networks by inviting outstanding students from around the world to study in Korea.",
+      "duration": "1 year of Korean language training + degree program duration",
+      "description": "The Global Korea Scholarship (GKS) program is a government-invited degree program aimed at fostering global talent and establishing international networks by inviting outstanding students from around the world to study in Korea.",
       "official_url": "https://www.studyinkorea.go.kr/eng/plan/scholarship.do",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:01.384324+00:00"
+      "last_checked": "2026-12-23T04:30:06.077647+00:00"
     },
     {
       "id": "06bb351df51f1f30963c",
@@ -3854,27 +4046,26 @@
       "eligible_countries": [],
       "degree_levels": [
         "Associate",
-        "Bachelor’s",
+        "Bachelor's",
         "Master's",
         "PhD"
       ],
       "fields": [],
       "funding_type": [
-        "tuition fee",
+        "tuition waiver",
         "stipend",
         "accommodation",
-        "flight ticket",
         "health insurance",
-        "language course"
+        "travel grant"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Türkiye Scholarships is a government-funded competitive scholarship program that provides international students with university and department placement, tuition fee coverage, a 1-year Turkish language course, accommodation, a once-off flight ticket, general health insurance, and a monthly stipend.",
+      "description": "Türkiye Scholarships is a comprehensive, government-funded scholarship program that provides university and department placement, tuition fee coverage, a 1-year Turkish language course, accommodation, a once-off flight ticket, health insurance, and a monthly stipend for international students at associate, bachelor, master, and PhD levels.",
       "official_url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:43.359677+00:00"
+      "last_checked": "2026-12-23T04:30:47.140286+00:00"
     },
     {
       "id": "1144991c2a5753a06173",
@@ -3883,7 +4074,7 @@
       "source": "Türkiye Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "Turkey"
+        "Türkiye"
       ],
       "eligible_countries": [],
       "degree_levels": [
@@ -3894,16 +4085,16 @@
       ],
       "fields": [],
       "funding_type": [
-        "Scholarship"
+        "scholarship"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Türkiye Scholarships offers various long-term (bachelor's, master's, PhD) and short-term (research, merit-based, art, joint) scholarship programs for international students and researchers.",
+      "description": "Türkiye Scholarships offers various long-term bachelor's, master's, and PhD scholarships, as well as short-term research and merit-based scholarships, and joint scholarship programs for international students.",
       "official_url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:58:48.852147+00:00"
+      "last_checked": "2026-12-23T04:30:52.615597+00:00"
     },
     {
       "id": "62e975a75b222bdc0731",
@@ -3932,7 +4123,7 @@
     {
       "id": "c8827272c9ca59671603",
       "title": "Türkiye Scholarships",
-      "provider": "Republic of Türkiye",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
       "source": "Türkiye Scholarships",
       "source_type": "official",
       "destination_countries": [
@@ -3947,11 +4138,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Türkiye Scholarships is a government-funded higher education scholarship program for international students that includes university and department placement, monthly stipends, tuition fees, health insurance, accommodation, Turkish language courses, flight tickets, and academic/cultural programs.",
+      "description": "Türkiye Scholarships is a government-funded higher education scholarship program for international students, providing university placement, monthly stipends, tuition coverage, health insurance, accommodation, Turkish language courses, and flight tickets.",
       "official_url": "https://www.turkiyeburslari.gov.tr/about",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:37.844024+00:00"
+      "last_checked": "2026-12-23T04:30:41.755455+00:00"
     },
     {
       "id": "994f5f8e74f4b7cba7f3",
@@ -3993,7 +4184,7 @@
       ],
       "eligible_countries": [
         "IsDB member countries",
-        "Muslim communities in other countries"
+        "Muslim communities worldwide"
       ],
       "degree_levels": [
         "Associate",
@@ -4013,11 +4204,11 @@
       "deadline": "2026-02-20",
       "start_date": null,
       "duration": null,
-      "description": "The Türkiye Scholarships – IsDB Joint Scholarship Program is co-funded by the Presidency for Turks Abroad and Related Communities (YTB) and the Islamic Development Bank (IsDB). The program aims to enable high-achieving students from IsDB member countries and Muslim communities living in other countries to receive education at internationally recognized standards at prestigious universities in Türkiye.",
+      "description": "The Türkiye Scholarships – IsDB Joint Scholarship Program is co-funded by the Presidency for Turks Abroad and Related Communities (YTB) and the Islamic Development Bank (IsDB). The program aims to enable high-achieving students from IsDB member countries and Muslim communities living in other countries to receive education at prestigious universities in Türkiye in fields aligned with the Sustainable Development Goals.",
       "official_url": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:58:59.015217+00:00"
+      "last_checked": "2026-12-23T04:30:59.578363+00:00"
     },
     {
       "id": "c591c874726e40175d11",
@@ -4028,28 +4219,30 @@
       "destination_countries": [
         "Türkiye"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "All countries"
+      ],
       "degree_levels": [
-        "associate",
-        "bachelor’s",
-        "master’s",
-        "doctoral"
+        "Associate",
+        "Bachelor’s",
+        "Master’s",
+        "Doctoral"
       ],
       "fields": [],
       "funding_type": [
-        "tuition waiver",
-        "accommodation",
-        "health insurance",
-        "financial support"
+        "Scholarship",
+        "Tuition waiver",
+        "Accommodation",
+        "Health insurance"
       ],
       "deadline": "2026-02-20",
       "start_date": null,
       "duration": null,
-      "description": "Türkiye Scholarships is a government-funded, competitive scholarship program for international students to pursue full-time or short-term programs at top universities in Türkiye. It includes financial support, tuition fees, accommodation, and health insurance, as well as university placement.",
+      "description": "Türkiye Scholarships is a government-funded, competitive scholarship program for international students to pursue full-time or short-term programs at universities in Türkiye. The scholarship includes financial support, tuition fee coverage, accommodation, and health insurance.",
       "official_url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:59:04.813545+00:00"
+      "last_checked": "2026-12-23T04:31:05.054130+00:00"
     },
     {
       "id": "51b6c95f7266d6b5c8f3",
@@ -4058,22 +4251,24 @@
       "source": "Türkiye Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "Türkiye"
+        "Turkey"
       ],
       "eligible_countries": [],
       "degree_levels": [
         "Higher Education"
       ],
       "fields": [],
-      "funding_type": [],
+      "funding_type": [
+        "Training Program"
+      ],
       "deadline": "2021-10-10",
       "start_date": null,
       "duration": null,
-      "description": "The International Student Academy is a set of programs aimed at strengthening the academic, social and cultural lives of international students studying at higher education institutions in Turkey. Programs include Seminar Programs, Specialization Programs, Cultural and Art Programs, and Online Programs.",
+      "description": "The International Student Academy is a set of programs aimed at strengthening the academic, social, and cultural lives of international students studying at higher education institutions in Turkey. It consists of Seminar Programs, Specialization Programs, Cultural and Art Programs, and Online Programs. Training is held in Turkish.",
       "official_url": "https://www.turkiyeburslari.gov.tr/FAQ/Category/7?q=28",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:59:16.880452+00:00"
+      "last_checked": "2026-12-23T04:31:15.805095+00:00"
     },
     {
       "id": "b0099ff6ac25ba08e431",
@@ -4122,11 +4317,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Manaaki New Zealand Scholarships provide funding for international students to undertake undergraduate and postgraduate study, as well as short-term training, to help build prosperity, security, and sustainable growth in partner countries.",
+      "description": "The Manaaki New Zealand Scholarship Programme provides full academic scholarships and short term training for international students to study in New Zealand to help build prosperity, security, and sustainable growth in partner countries.",
       "official_url": "https://www.nzscholarships.govt.nz/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:03.062802+00:00"
+      "last_checked": "2026-12-23T04:32:00.377858+00:00"
     },
     {
       "id": "5b9f407ac1db20d4a787",
@@ -4136,34 +4331,6 @@
       "source_type": "official",
       "destination_countries": [
         "New Zealand"
-      ],
-      "eligible_countries": [],
-      "degree_levels": [
-        "Undergraduate",
-        "Postgraduate"
-      ],
-      "fields": [],
-      "funding_type": [
-        "scholarship"
-      ],
-      "deadline": null,
-      "start_date": null,
-      "duration": null,
-      "description": "Manaaki New Zealand Scholarships offer full academic scholarships and short-term training for international students to study in New Zealand. The programs are designed to provide a world-class education and build leadership skills that scholars can take back to their home countries.",
-      "official_url": "https://www.nzscholarships.govt.nz/why-study-in-new-zealand/",
-      "status": "unknown",
-      "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:08.503869+00:00"
-    },
-    {
-      "id": "582abd995e606810c4a4",
-      "title": "Manaaki New Zealand Scholarships",
-      "provider": "New Zealand government",
-      "source": "New Zealand Scholarships",
-      "source_type": "official",
-      "destination_countries": [
-        "New Zealand",
-        "Pacific"
       ],
       "eligible_countries": [],
       "degree_levels": [
@@ -4177,11 +4344,40 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "Full tertiary scholarships for eligible international students from developing countries to study fulltime at a New Zealand or Pacific education institution.",
-      "official_url": "https://www.nzscholarships.govt.nz/types-of-manaaki-scholarships/",
+      "description": "Manaaki New Zealand Scholarships offer full academic scholarships for undergraduate and postgraduate study, as well as short-term training scholarships. Recipients gain a globally recognised education and the opportunity to build life-long connections to New Zealand.",
+      "official_url": "https://www.nzscholarships.govt.nz/why-study-in-new-zealand/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:13.670985+00:00"
+      "last_checked": "2026-12-23T04:32:05.743710+00:00"
+    },
+    {
+      "id": "582abd995e606810c4a4",
+      "title": "Manaaki New Zealand Scholarships",
+      "provider": "New Zealand Government",
+      "source": "New Zealand Scholarships",
+      "source_type": "official",
+      "destination_countries": [
+        "New Zealand",
+        "Pacific"
+      ],
+      "eligible_countries": [],
+      "degree_levels": [
+        "undergraduate",
+        "postgraduate",
+        "vocational"
+      ],
+      "fields": [],
+      "funding_type": [
+        "scholarship"
+      ],
+      "deadline": null,
+      "start_date": null,
+      "duration": null,
+      "description": "The New Zealand government offers scholarships to eligible citizens from developing countries to study abroad at a New Zealand or Pacific education institution. Available types include full tertiary scholarships for undergraduate and postgraduate study, vocational short-term training, thematic short-term cohort training, and English language training for officials.",
+      "official_url": "https://www.nzscholarships.govt.nz/types-of-manaaki-scholarships/",
+      "status": "unknown",
+      "listing_type": "funding_page",
+      "last_checked": "2026-12-23T04:32:11.086729+00:00"
     },
     {
       "id": "4a2153396c1650345b4c",
@@ -4204,11 +4400,11 @@
       "deadline": "2027-03-31",
       "start_date": null,
       "duration": null,
-      "description": "Manaaki New Zealand Scholarships provide opportunities for international students to undertake undergraduate and postgraduate study in New Zealand. The scholarships are available to citizens from specific eligible regions and countries.",
+      "description": "Manaaki New Zealand Scholarships are available for international tertiary students to study at one of eight universities or three institutes of technology in New Zealand.",
       "official_url": "https://www.nzscholarships.govt.nz/international-tertiary-students/",
       "status": "upcoming",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:20.205858+00:00"
+      "last_checked": "2026-12-23T04:32:16.506806+00:00"
     },
     {
       "id": "f5d17df7628e8ae57af4",
@@ -4296,7 +4492,6 @@
         "Public Sector Leadership",
         "Public Health Management",
         "Trade Policy",
-        "Good Governance",
         "Diplomatic Training",
         "Climate Change and Resilience",
         "Renewable Energy Project Management",
@@ -4304,16 +4499,16 @@
         "Food and Agribusiness Value Chains"
       ],
       "funding_type": [
-        "Short Term Training"
+        "short-term training"
       ],
       "deadline": null,
       "start_date": null,
       "duration": "2 to 4 weeks",
-      "description": "Thematic Short Term Training Scholarships provide skills training for professionals from eligible countries to learn new skills from New Zealand and use these to progress their country's social and economic development. Courses are delivered by reputable education institutions in New Zealand and are available either in New Zealand or online.",
+      "description": "Short professional training courses for mid and senior level professionals from eligible countries to build knowledge and skills in specific sectors, sharing New Zealand's experiences and expertise. Courses are delivered by reputable education institutions in New Zealand and can be taken in New Zealand or online.",
       "official_url": "https://www.nzscholarships.govt.nz/thematic-short-term-training-scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:27.234489+00:00"
+      "last_checked": "2026-12-23T04:32:22.495431+00:00"
     },
     {
       "id": "b2b07870a430355bed5d",
@@ -4344,36 +4539,32 @@
         "Vanuatu",
         "Wallis and Futuna"
       ],
-      "degree_levels": [
-        "Professional training"
-      ],
+      "degree_levels": [],
       "fields": [
         "Climate Change and Resilience",
         "Disaster Risk Management",
         "Food Security and Agriculture",
         "Renewable energy",
-        "Governance",
+        "Good Governance",
         "Law and Justice",
         "Economic Resilience",
-        "Private Sector",
         "Information Communications Technology",
         "Tourism",
         "Fisheries"
       ],
       "funding_type": [
-        "Tuition fees",
-        "Stipend",
-        "Living costs",
-        "Travel costs"
+        "tuition fees",
+        "stipend",
+        "travel allowance"
       ],
       "deadline": null,
       "start_date": null,
-      "duration": "One week to 12 months",
-      "description": "The New Zealand Government offers Vocational Short Term Training Scholarships to fund skills training and work experience for professionals from eligible countries to learn new skills in New Zealand, undertake a work placement, or participate in an online/in-country training course.",
+      "duration": "one week to 12 months",
+      "description": "The New Zealand Government offers Vocational Short Term Training Scholarships to fund skills training and work experience for professionals from eligible countries to support social and economic development. Successful applicants undertake a training course with a New Zealand certified training provider, a work placement, or participate in an online or in-country training course.",
       "official_url": "https://www.nzscholarships.govt.nz/vocational-short-term-scholarships/",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:32.940623+00:00"
+      "last_checked": "2026-12-23T04:32:28.279893+00:00"
     },
     {
       "id": "f3398fa7e3543ab9e7f3",
@@ -4429,11 +4620,11 @@
       "deadline": null,
       "start_date": null,
       "duration": "10 weeks",
-      "description": "Manaaki New Zealand Scholarships for government officials from eligible African and Asian countries to come to New Zealand for English language training and to build professional links.",
+      "description": "The New Zealand Government offers scholarships to government officials from eligible African and Asian countries to come to New Zealand for English language training. The program is specifically for government officials and follows a nomination process via New Zealand Embassies or High Commissions.",
       "official_url": "https://www.nzscholarships.govt.nz/english-language-training-for-officials-scholarships/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:38.709091+00:00"
+      "last_checked": "2026-12-23T04:32:34.032550+00:00"
     },
     {
       "id": "1cc8d2713d72020b7032",
@@ -4447,8 +4638,8 @@
       ],
       "eligible_countries": [
         "Fiji",
-        "French Polynesia",
         "New Caledonia",
+        "French Polynesia",
         "Wallis and Futuna",
         "Kiribati",
         "Naoero",
@@ -4480,53 +4671,51 @@
         "PhD"
       ],
       "fields": [],
-      "funding_type": [
-        "Scholarship"
-      ],
+      "funding_type": [],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Manaaki New Zealand Scholarship Programme offers scholarships to citizens from eligible countries in the Pacific and Asia for undergraduate and postgraduate study in New Zealand or at specific Pacific universities.",
+      "description": "The Manaaki New Zealand Scholarship Programme offers funding for citizens from eligible countries in the Pacific and Asia to study at New Zealand or Pacific tertiary education institutes. The program covers various levels of study from undergraduate to PhD.",
       "official_url": "https://www.nzscholarships.govt.nz/check-eligible-countries/",
       "status": "closed",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T19:00:45.299758+00:00"
+      "last_checked": "2026-12-23T04:32:40.069139+00:00"
     },
     {
       "id": "3857e320da0299cdc381",
-      "title": "Samoa Foundation Scholarship",
-      "provider": "Manaaki New Zealand Scholarship Programme",
+      "title": "Manaaki New Zealand Scholarship",
+      "provider": "Manaaki | Education New Zealand",
       "source": "New Zealand Scholarships",
       "source_type": "official",
       "destination_countries": [
         "New Zealand"
       ],
-      "eligible_countries": [
-        "Samoa"
+      "eligible_countries": [],
+      "degree_levels": [
+        "undergraduate",
+        "postgraduate"
       ],
-      "degree_levels": [],
       "fields": [],
       "funding_type": [
         "scholarship"
       ],
-      "deadline": "2026-09-04",
+      "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "A scholarship opportunity for applicants from Samoa to study in New Zealand. Applications open on 4 August 2026 and close on 4 September 2026.",
+      "description": "The Manaaki New Zealand Scholarship programme provides opportunities for citizens from eligible countries to study in New Zealand at universities or institutes of technology, or at specific Pacific universities. The program includes undergraduate and postgraduate study, as well as short-term training scholarships.",
       "official_url": "https://www.nzscholarships.govt.nz/how-to-apply-for-a-scholarship/",
-      "status": "upcoming",
+      "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:50.848984+00:00"
+      "last_checked": "2026-12-23T04:32:45.399723+00:00"
     },
     {
       "id": "8379bf0c45ab90dc3735",
-      "title": "Manaaki New Zealand Scholarships",
+      "title": "Manaaki New Zealand Scholarship",
       "provider": "New Zealand Government",
       "source": "New Zealand Scholarships",
       "source_type": "official",
       "destination_countries": [
-        "New Zealand",
-        "Fiji"
+        "New Zealand"
       ],
       "eligible_countries": [],
       "degree_levels": [
@@ -4541,11 +4730,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Manaaki New Zealand Scholarships are funded by the New Zealand Government and offer citizens from specific developing countries the opportunity to study in New Zealand or at selected Pacific universities. The scholarships support social and economic development in the scholars' home countries, with a requirement for scholars to return home for at least two years following the completion of their studies.",
+      "description": "The Manaaki New Zealand Scholarship programme provides citizens from eligible developing countries the opportunity to study in New Zealand to help contribute to their home country's social and economic development.",
       "official_url": "https://www.nzscholarships.govt.nz/check-eligibility-criteria/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:00:56.306552+00:00"
+      "last_checked": "2026-12-23T04:32:50.657406+00:00"
     },
     {
       "id": "5af7041266a6c7e2c65f",
@@ -4711,7 +4900,7 @@
       "official_url": "https://www.worldbank.org/en/programs/scholarships",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:07.797846+00:00"
+      "last_checked": "2026-12-23T04:33:01.677602+00:00"
     },
     {
       "id": "f81293930c3b1194f636",
@@ -4737,12 +4926,12 @@
       "official_url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp-promotion-and-outreach",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:30.044759+00:00"
+      "last_checked": "2026-12-23T04:33:23.414731+00:00"
     },
     {
       "id": "54cc8b5bd068c0939077",
-      "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) for Japanese Nationals",
-      "provider": "World Bank",
+      "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) - Japanese Nationals",
+      "provider": "World Bank / Government of Japan",
       "source": "World Bank Scholarships",
       "source_type": "official",
       "destination_countries": [
@@ -4756,23 +4945,23 @@
         "PhD"
       ],
       "fields": [
-        "Development-related"
+        "Development-related fields"
       ],
       "funding_type": [
-        "Scholarship"
+        "scholarship"
       ],
       "deadline": "2027-04-16",
       "start_date": null,
-      "duration": "up to two years",
-      "description": "The JJ/WBGSP provides scholarships for up to two-years to a limited number of Japanese mid-career professionals who are dedicated to the alleviation of poverty and enhanced shared prosperity in developing countries, and who have been admitted to or are currently enrolled in a master’s or PhD graduate degree program outside of Japan and in development-related fields.",
+      "duration": "Up to two years",
+      "description": "The JJ/WBGSP provides scholarships for Japanese mid-career professionals who are dedicated to the alleviation of poverty and enhanced shared prosperity in developing countries, and who have been admitted to or are currently enrolled in a master’s or PhD graduate degree program outside of Japan in development-related fields.",
       "official_url": "https://www.worldbank.org/en/programs/scholarships/japanese-nationals",
       "status": "upcoming",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:19.434704+00:00"
+      "last_checked": "2026-12-23T04:33:12.641928+00:00"
     },
     {
       "id": "f468b45cf95b0dfb6e0a",
-      "title": "Joint Japan/World Bank Scholarship Program (JJ/WBGSP)",
+      "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
       "provider": "World Bank and Government of Japan",
       "source": "World Bank Scholarships",
       "source_type": "official",
@@ -4788,11 +4977,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Joint Japan/World Bank Scholarship Program (JJ/WBGSP) aims to strengthen human resources in developing countries by providing scholarships to individuals to enhance their expertise and skill levels, contributing to policy reform for economic growth and social development.",
+      "description": "The Joint Japan/World Bank Scholarship Program (JJ/WBGSP) aims to strengthen human resources in developing countries by providing scholarships to nationals from developing countries to pursue graduate studies, as well as specific windows for Japanese nationals.",
       "official_url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp-reports",
-      "status": "unknown",
+      "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:24.667549+00:00"
+      "last_checked": "2026-12-23T04:33:17.851929+00:00"
     },
     {
       "id": "4ee31d23c501b0def25e",
@@ -4809,11 +4998,13 @@
       ],
       "fields": [
         "Public Policy",
-        "Development Studies",
+        "International Development",
         "Economics",
         "Public Health",
-        "Environmental Management",
-        "Sustainability"
+        "Sustainability",
+        "Environmental Studies",
+        "Water Management",
+        "Engineering"
       ],
       "funding_type": [
         "Scholarship"
@@ -4821,11 +5012,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) provides scholarships to citizens of developing countries to pursue graduate studies in selected participating master's programs at universities around the world.",
+      "description": "List of participating university programs for the World Bank Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) for the 2027 application cycle.",
       "official_url": "https://www.worldbank.org/en/brief/2026/08/21/jjwbgsp-participating-programs",
       "status": "unknown",
       "listing_type": "database",
-      "last_checked": "2026-12-22T19:01:58.663886+00:00"
+      "last_checked": "2026-12-23T04:33:51.460083+00:00"
     },
     {
       "id": "bfc790098585b33eb15b",
@@ -4840,30 +5031,33 @@
         "Oceania",
         "Japan"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "World Bank member developing countries"
+      ],
       "degree_levels": [
         "Master's"
       ],
       "fields": [
-        "development-related topics",
-        "economic policy management",
-        "tax policy",
-        "infrastructure management"
+        "Economic policy management",
+        "Tax policy",
+        "Infrastructure management",
+        "Development-related topics"
       ],
       "funding_type": [
-        "tuition",
-        "stipend",
-        "airfare",
-        "health insurance"
+        "Tuition",
+        "Stipend",
+        "Airfare",
+        "Health insurance",
+        "Travel allowance"
       ],
       "deadline": "2027-05-21",
       "start_date": null,
-      "duration": "up to 2 years",
-      "description": "The JJ/WBGSP offers scholarships for 44 Participating Master’s Programs in 24 universities for citizens of developing countries with relevant professional experience. The scholarship covers tuition, living expenses, airfare, and insurance. Applicants must be admitted unconditionally to a participating master's program and commit to returning to their home country after graduation.",
+      "duration": "Up to two years",
+      "description": "The JJ/WBGSP provides scholarships to citizens of developing countries with relevant professional experience to pursue a master's degree in a development-related topic at participating universities. Applicants must be admitted to one of the designated participating master's programs.",
       "official_url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:13.430796+00:00"
+      "last_checked": "2026-12-23T04:33:07.113426+00:00"
     },
     {
       "id": "8989b42ae839cca26b02",
@@ -4880,16 +5074,16 @@
         "Development economics"
       ],
       "funding_type": [
-        "Fellowship"
+        "fellowship"
       ],
       "deadline": null,
       "start_date": null,
       "duration": "8 months",
-      "description": "The Robert S. McNamara Fellowships Program (RSMFP) matches aspiring development economics researchers from developing countries with World Bank research economists, creating unique opportunities for the fellows to participate in rigorous policy-relevant research in the World Bank’s Development Economics Vice Presidency (DEC).",
-      "official_url": "https://www.worldbank.org/en/brief/2024/07/16/robert-s-mcnamara-fellowships-program",
+      "description": "The Robert S. McNamara Fellowships Program (RSMFP) matches aspiring development economics researchers from developing countries with World Bank research economists to participate in rigorous policy-relevant research in the World Bank’s Development Economics Vice Presidency (DEC). Fellows are hosted at the World Bank in Washington, D.C. for 8 months.",
+      "official_url": "https://www.worldbank.org/en/programs/scholarships/brief/robert-s-mcnamara-fellowships-program",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:53.120305+00:00"
+      "last_checked": "2026-12-23T04:33:46.193289+00:00"
     },
     {
       "id": "01102957048537a7e57b",
@@ -5005,7 +5199,23 @@
       "destination_countries": [
         "Sweden"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "Armenia",
+        "Azerbaijan",
+        "Belarus",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "Georgia",
+        "Germany",
+        "Latvia",
+        "Lithuania",
+        "Moldova",
+        "Norway",
+        "Poland",
+        "Sweden",
+        "Ukraine"
+      ],
       "degree_levels": [],
       "fields": [],
       "funding_type": [
@@ -5018,7 +5228,7 @@
       "official_url": "https://si.se/en/apply/funding-grants/",
       "status": "closed",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T18:53:18.293520+00:00"
+      "last_checked": "2026-12-23T04:07:20.142872+00:00"
     },
     {
       "id": "dee77abbc0ad8adb0878",
@@ -5031,25 +5241,26 @@
       ],
       "eligible_countries": [],
       "degree_levels": [
-        "bachelor",
-        "master",
-        "one-tier master",
-        "doctoral"
+        "Bachelor",
+        "Master",
+        "One-tier master",
+        "Doctoral",
+        "Preparatory",
+        "Specialisation"
       ],
       "fields": [],
       "funding_type": [
-        "tuition waiver",
-        "monthly stipend",
-        "accommodation contribution"
+        "Stipend",
+        "Accommodation allowance"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Stipendium Hungaricum Scholarship Programme provides funding for international students to pursue bachelor, master, one-tier master, and doctoral studies in Hungary. The scholarship includes exemption from tuition fees, a monthly stipend, and an accommodation contribution. Specific eligibility and application details are managed via the program's official channels.",
+      "description": "The Stipendium Hungaricum Scholarship is a state-funded programme offering study opportunities for international students at higher education institutions in Hungary. The programme covers various degree levels and provides support for living and accommodation costs, while requiring students to fulfill academic requirements, participate in Hungarian language courses, and maintain residency in Hungary.",
       "official_url": "https://stipendiumhungaricum.hu/",
       "status": "unknown",
-      "listing_type": "program",
-      "last_checked": "2026-12-22T18:57:03.352941+00:00"
+      "listing_type": "funding_page",
+      "last_checked": "2026-12-23T04:29:05.991942+00:00"
     },
     {
       "id": "63314dd3d5d58073e2e1",
@@ -5135,11 +5346,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "A scholarship program offered by the Aichi Prefectural Government for Master's degree students and graduate research students.",
+      "description": "A scholarship program for international students offered by the Aichi Prefectural Government for Master's degree programs and graduate research students.",
       "official_url": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php",
       "status": "unknown",
       "listing_type": "database",
-      "last_checked": "2026-12-22T18:57:45.608717+00:00"
+      "last_checked": "2026-12-23T04:29:51.755473+00:00"
     },
     {
       "id": "170e7d77f1ced95486f1",
@@ -5181,7 +5392,7 @@
     },
     {
       "id": "632997512a5585555fdd",
-      "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) Participating Programs 2027 — Application Window #2",
+      "title": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) - Application Window #2",
       "provider": "World Bank",
       "source": "World Bank Scholarships",
       "source_type": "official",
@@ -5199,28 +5410,30 @@
       ],
       "fields": [
         "Public Policy",
-        "International Development",
+        "Climate Change",
         "Economics",
         "Environmental Management",
-        "Public Administration",
+        "Development",
         "Urban Studies",
         "Water Education",
         "Taxation Policy",
-        "Global Health",
-        "Civil Engineering",
-        "Agriculture"
+        "International Relations",
+        "Health Policy",
+        "Engineering",
+        "Agriculture",
+        "Refugee Studies"
       ],
       "funding_type": [
-        "scholarship"
+        "Scholarship"
       ],
       "deadline": "2027-05-21",
       "start_date": null,
       "duration": null,
-      "description": "The Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) supports graduate studies in development-related topics at selected universities worldwide. Application Window #2 for the 2027 program is open from March 29 to May 21, 2027.",
+      "description": "The Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) provides scholarships for developing country nationals to undertake graduate studies in selected master's programs at participating universities around the world. Window #2 for 2027 is open from March 29 to May 21, 2027.",
       "official_url": "https://www.worldbank.org/en/programs/scholarships/brief/jjwbgsp-participating-programs-2022-2024-application-window-2",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:47.577159+00:00"
+      "last_checked": "2026-12-23T04:33:40.753818+00:00"
     },
     {
       "id": "ae76ad8554bedcbcb530",
@@ -5307,7 +5520,7 @@
     {
       "id": "04dce3f7d7e7f16d0ac3",
       "title": "Make Our Planet Great Again (MOPGA) Fellowships",
-      "provider": "Campus France, French Ministry of Europe and Foreign Affairs, and Ministry of Higher Education and Research",
+      "provider": "Campus France",
       "source": "Eiffel Excellence Scholarship",
       "source_type": "official",
       "destination_countries": [
@@ -5317,8 +5530,8 @@
       "degree_levels": [
         "Master 1",
         "Master 2",
-        "PhD",
-        "Postdoc"
+        "Doctorat / PhD",
+        "Post doc"
       ],
       "fields": [
         "Agronomy",
@@ -5329,20 +5542,20 @@
         "Climate change and sustainability",
         "Energy transition",
         "Societal challenges of environmental issues",
-        "Human, animal and ecosystem health (One Health)"
+        "One Health"
       ],
       "funding_type": [
-        "fellowship",
-        "research grant"
+        "Fellowship",
+        "Grant"
       ],
       "deadline": null,
       "start_date": null,
       "duration": "12 months",
-      "description": "The MOPGA fellowship program supports cutting-edge scientific projects addressing environmental and climate change issues. It facilitates the mobility of early career international researchers to promote collaboration with French research institutions.",
+      "description": "The MOPGA fellowship program supports cutting-edge scientific projects addressing issues related to the environment and climate change. The visiting fellowships are geared towards strengthening scientific contributions to climate change issues raised by the COPs and aim to facilitate the mobility of early career international researchers to collaborate with leading French research institutions.",
       "official_url": "https://www.campusfrance.org/en/make-our-planet-great-again-en",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:54:32.204461+00:00"
+      "last_checked": "2026-12-23T04:08:07.139078+00:00"
     },
     {
       "id": "6ac2d9537c3b8b625fb9",
@@ -5379,17 +5592,19 @@
     {
       "id": "d1779e6f18a0584baaae",
       "title": "YTB-IsDB Joint Scholarship Program 2025",
-      "provider": "YTB and IsDB",
+      "provider": "YTB and Islamic Development Bank (IsDB)",
       "source": "Türkiye Scholarships",
       "source_type": "official",
       "destination_countries": [
         "Türkiye"
       ],
-      "eligible_countries": [],
+      "eligible_countries": [
+        "IsDB member countries"
+      ],
       "degree_levels": [
         "Associate",
         "Bachelor's",
-        "Master's",
+        "Master’s",
         "PhD"
       ],
       "fields": [
@@ -5397,18 +5612,18 @@
         "Technology"
       ],
       "funding_type": [
-        "scholarship",
-        "loan",
-        "grant"
+        "Scholarship",
+        "Grant",
+        "Loan"
       ],
       "deadline": "2025-03-20",
       "start_date": null,
       "duration": null,
-      "description": "YTB and IsDB offer scholarships to students and scholars from IsDB member countries to pursue studies at universities in Türkiye. Selected candidates receive university admission and a full scholarship. For associate and bachelor’s degrees, the scholarship is an interest-free loan (Qard-Hasan) requiring repayment after graduation.",
+      "description": "YTB and IsDB offer scholarships to students and scholars from IsDB member countries to pursue studies at prestigious universities in Türkiye in Science and Technology subjects. For associate and bachelor’s degrees, the scholarship is an interest-free loan (Qard-Hasan) requiring repayment to the IsDB Education Trust after graduation.",
       "official_url": "https://www.turkiyeburslari.gov.tr/announcements/ytbisdb-joint-scholarship-program-2025-applications-116",
       "status": "closed",
       "listing_type": "program",
-      "last_checked": "2026-12-22T18:59:11.481180+00:00"
+      "last_checked": "2026-12-23T04:31:10.558176+00:00"
     },
     {
       "id": "95ca48bd920422194800",
@@ -5572,11 +5787,11 @@
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "List of countries eligible for the Joint Japan/World Bank Graduate Scholarship Program.",
+      "description": "List of countries eligible for Joint Japan/World Bank Graduate Scholarship Program.",
       "official_url": "https://www.worldbank.org/en/brief/2026/07/15/countries-eligible-for-jjwbgsp-scholarship",
       "status": "unknown",
       "listing_type": "funding_page",
-      "last_checked": "2026-12-22T05:30:48.182005+00:00"
+      "last_checked": "2026-12-23T04:33:29.558923+00:00"
     },
     {
       "id": "ea5da7555bf18a6e6efc",
@@ -5823,23 +6038,29 @@
         "Master"
       ],
       "fields": [
+        "Social Policy and Management",
+        "Global Health Policy and Management",
         "Public Policy",
-        "Global Health",
-        "Economics",
+        "Economic Policy Management",
+        "Global Leadership",
+        "Public Health",
+        "Health Equity",
         "Development Practice",
-        "Sustainability"
+        "Economic and Public Policy",
+        "Policy Economics",
+        "Systemic Risk"
       ],
       "funding_type": [
-        "Scholarship"
+        "scholarship"
       ],
       "deadline": "2027-02-26",
       "start_date": null,
       "duration": null,
-      "description": "The Joint Japan/World Bank Graduate Scholarship Program provides funding for selected Master's programs at various partner universities for the 2027 Application Window #1.",
+      "description": "The JJ/WBGSP offers scholarships for master's degree programs at participating universities. Application Window #1 for 2027 is open from January 18 to February 26, 2027. Participating programs include courses at Brandeis University, Columbia University, Johns Hopkins University, KIT/Vrije Universiteit Amsterdam, University of California-Berkeley, University of Tsukuba, Williams College, and Yale University.",
       "official_url": "https://www.worldbank.org/en/brief/2026/08/31/jjwbgsp-participating-programs-2022-2024-application-window-1",
       "status": "open",
       "listing_type": "program",
-      "last_checked": "2026-12-22T19:01:42.075869+00:00"
+      "last_checked": "2026-12-23T04:33:35.210966+00:00"
     },
     {
       "id": "04b0c437d047181817dd",
@@ -6026,20 +6247,20 @@
       ],
       "eligible_countries": [],
       "degree_levels": [
-        "PhD"
+        "Doctoral"
       ],
       "fields": [],
       "funding_type": [
-        "scholarship"
+        "Scholarship"
       ],
       "deadline": null,
       "start_date": null,
       "duration": null,
-      "description": "The Vanier Canada Graduate Scholarships (Vanier CGS) program aims to attract and retain world-class doctoral students by supporting students who demonstrate both leadership skills and a high standard of scholarly achievement in graduate studies in the social sciences and/or humanities, natural sciences and/or engineering and health.",
+      "description": "The Vanier Canada Graduate Scholarships program helps Canadian institutions attract and retain world-class doctoral students by supporting students who demonstrate both leadership skills and a high standard of scholarly achievement in graduate studies in the social sciences and/or humanities, natural sciences and/or engineering and health.",
       "official_url": "https://vanier.gc.ca/",
       "status": "unknown",
       "listing_type": "program",
-      "last_checked": "2026-12-21T03:05:09.171928+00:00"
+      "last_checked": "2026-12-23T04:29:20.614568+00:00"
     },
     {
       "id": "93213151107b43771a46",
